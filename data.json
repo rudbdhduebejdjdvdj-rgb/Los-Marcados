@@ -1,0 +1,66 @@
+{
+  "organization": {
+    "name": "Los Marcados",
+    "tag": "LMD",
+    "founded": 2026,
+    "game": "Fortnite",
+    "mode": "Build",
+    "format": "Duo",
+    "motto": "No excuses.",
+    "tagline": "Marcamos el ritmo.",
+    "rank": "Diamante I",
+    "rankUpdated": "Pendiente de actualización",
+    "verification": "Pendiente de revisión semanal"
+  },
+  "team": {
+    "rank": "Diamante I",
+    "killsPerMatch": "—",
+    "wins": "—",
+    "tournaments": "—",
+    "lastUpdated": "Pendiente",
+    "verificationStatus": "Pendiente de verificar"
+  },
+  "players": {
+    "kewz": {
+      "name": "KEWZ",
+      "role": "IGL",
+      "epicId": "Pendiente de verificar",
+      "platform": "Pendiente de confirmar",
+      "kills": "—",
+      "wins": "—",
+      "tournaments": "—",
+      "trackerUrl": "",
+      "portrait": "",
+      "description": "Responsable de las decisiones de rotación, pelea y posicionamiento del dúo.",
+      "socials": []
+    },
+    "ryft": {
+      "name": "RYFT",
+      "role": "Fragger",
+      "epicId": "Pendiente de verificar",
+      "platform": "Pendiente de confirmar",
+      "kills": "—",
+      "wins": "—",
+      "tournaments": "—",
+      "trackerUrl": "",
+      "portrait": "",
+      "description": "Responsable de iniciar enfrentamientos favorables, presionar y ejecutar los cierres.",
+      "socials": []
+    }
+  },
+  "tournaments": [],
+  "socials": {
+    "instagram": "",
+    "tiktok": "",
+    "x": ""
+  },
+  "contact": {
+    "discordInvite": "",
+    "organizerEmail": "",
+    "discordOrganizerChannel": ""
+  },
+  "settings": {
+    "statsReview": "weekly",
+    "languageDefault": "es"
+  }
+}
