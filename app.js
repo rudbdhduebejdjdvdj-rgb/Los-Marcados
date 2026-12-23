@@ -22,6 +22,6 @@ const gear=$(".gear-one"),gear2=$(".gear-two");if(!body.classList.contains("moti
 const clamp=v=>Math.max(0,Math.min(1,v));const logoEnd=clamp((p-.91)/.07);const logoStart=p<.12?1-p/.12:0;const logoOpacity=Math.max(logoStart,logoEnd);$("#originMark").style.opacity=String(logoOpacity);$("#originMark").style.transform="translate(-50%,0) scale("+(p<.12?1-p*.5:.5+logoEnd*.5)+")";
 const duoProgress=clamp((p-.78)/.1);$("#originDuo").style.opacity=String(duoProgress);$("#originDuo").style.transform="translate(-50%,"+(20-duoProgress*20)+"px)";$(".origin-copy").style.opacity=String(1-clamp((p-.76)/.09));
 if(p>=.999){finish();}}
-if(active){body.classList.add("origin-pending");window.addEventListener("scroll",update,{passive:true});window.addEventListener("resize",update);window.addEventListener("lmd-language-change",update);update();}else{origin.hidden=true;body.classList.add("origin-done");}
+if(active){body.classList.add("origin-pending");window.addEventListener("scroll",update,{passive:true});window.addEventListener("resize",update);window.addEventListener("lmd-language-change",()=>{lastChapter=-2;update();});update();}else{origin.hidden=true;body.classList.add("origin-done");}
 $("#skipOrigin")?.addEventListener("click",finish);$("#replayOrigin")?.addEventListener("click",start);
 })();
