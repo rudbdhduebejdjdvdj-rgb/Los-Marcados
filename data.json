@@ -32,7 +32,8 @@
       "trackerUrl": "",
       "portrait": "",
       "description": "Responsable de las decisiones de rotación, pelea y posicionamiento del dúo.",
-      "socials": []
+      "socials": [],
+      "rank": "Pendiente de verificar"
     },
     "ryft": {
       "name": "RYFT",
@@ -45,7 +46,8 @@
       "trackerUrl": "",
       "portrait": "",
       "description": "Responsable de iniciar enfrentamientos favorables, presionar y ejecutar los cierres.",
-      "socials": []
+      "socials": [],
+      "rank": "Pendiente de verificar"
     }
   },
   "tournaments": [],
